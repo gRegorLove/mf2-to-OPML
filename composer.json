@@ -1,0 +1,21 @@
+{
+	"name": "gregorlove/mf2-to-opml",
+	"description": "Convert microformats2 h-card to OPML",
+	"require": {
+		"php": ">=8.2",
+		"mf2/mf2": "^0.5",
+		"barnabywalters/mf-cleaner": "^0.2",
+		"cache/filesystem-adapter": "^3.0"
+	},
+	"require-dev": {
+		"phpunit/phpunit": "^10"
+	},
+	"autoload": {
+		"psr-4": {
+			"GregorMorrill\\": "src/GregorMorrill/"
+		},
+		"files": [
+			"src/GregorMorrill/Mf2toOPML/functions.php"
+		]
+	}
+}
